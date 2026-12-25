@@ -37,4 +37,4 @@ Rewrite suggestions are generated **only** from the passages already retrieved f
 
 ## License
 
-MIT
+[Semantic Craft No-Claude License 1.0 (Claude / Anthropic Prohibited)](LICENSE).
